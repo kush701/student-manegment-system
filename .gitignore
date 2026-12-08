@@ -1,0 +1,9 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+students.db
+student.db
+students.json
+students.jsonl
